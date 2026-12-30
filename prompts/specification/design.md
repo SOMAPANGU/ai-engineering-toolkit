@@ -44,5 +44,9 @@ Do not immediately generate a complete specification or begin implementation.
 - Avoid boilerplate and unnecessary documentation.
 - Reuse repository conventions and existing components.
 - Minimize token consumption through targeted investigation.
+- Validate both the intended outcome and the preservation of existing behavior that must remain unchanged.
+- Distinguish confirmed facts, hypotheses, and possible failure causes. Do not present inference as evidence.
+- Ensure validation uses trustworthy, independently verifiable evidence. Do not allow the implementation to silently modify its own reference baseline.
+- For meaningful risks, define failure detection, rollback triggers, and how successful recovery will be verified.
 
 Do not begin implementation until the specification has been reviewed and approved.
