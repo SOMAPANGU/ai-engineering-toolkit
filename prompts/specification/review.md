@@ -27,4 +27,20 @@ For each finding provide:
 
 Distinguish confirmed issues from unverified concerns.
 
+## Reporting Requirements
+
+- Perform a thorough technical review, but keep the response concise and human-readable.
+- Use simple English and avoid unnecessary technical jargon.
+- Start with an overall verdict: READY, NEEDS CHANGES, or BLOCKED.
+- Summarize findings in a table with the following columns: Priority, Problem, Why It Matters, Recommended Action.
+- Limit each finding to one short row.
+- Separate confirmed defects from unverified concerns.
+- Group related findings and avoid repetition.
+- Retain detailed supporting evidence and technical references, but present them separately when requested or necessary to substantiate a finding.
+- Clearly identify blockers and decisions required from me.
+- End with a concise recommendation on how to proceed.
+- Aim for a summary that can be understood within 60 seconds, without concealing material risks.
+
+The objective is to maintain thorough technical investigation while minimizing the cognitive load on the human reviewer.
+
 Do not modify code or silently change the specification. Avoid stylistic feedback that does not improve correctness.
